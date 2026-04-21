@@ -1,0 +1,660 @@
+{
+  "total": 93,
+  "passed": 27,
+  "syntax_valid": 72,
+  "compile_ok": 47,
+  "pass_rate": 0.2903225806451613,
+  "results": [
+    {
+      "task_id": "mux2to1v",
+      "passed": false,
+      "reason": "mismatch_114",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "m2014_q4d",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "always_casez",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "mt2015_q4a",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "conwaylife",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "mux256to1v",
+      "passed": false,
+      "reason": "mismatch_1849",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "gatesv",
+      "passed": false,
+      "reason": "mismatch_207",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "conditional",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "step_one",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "ece241_2014_q3",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "2012_q1g",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "review2015_shiftcount",
+      "passed": false,
+      "reason": "mismatch_1800",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "dff8",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "lemmings1",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "2012_q2b",
+      "passed": false,
+      "reason": "mismatch_198",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "xnorgate",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "lemmings1",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "vector2",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "circuit4",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "vector0",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "lemmings4",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "m2014_q4a",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "2012_q2b",
+      "passed": false,
+      "reason": "mismatch_198",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "circuit8",
+      "passed": false,
+      "reason": "mismatch_144",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "mux2to1v",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "fadd",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "alwaysblock1",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "vector0",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "always_casez",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "mux2to1",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "ece241_2013_q7",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "count1to10",
+      "passed": false,
+      "reason": "mismatch_398",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "2014_q3fsm",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "count10",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "xnorgate",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "m2014_q4g",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "vector5",
+      "passed": false,
+      "reason": "mismatch_99",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "2014_q3bfsm",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "review2015_shiftcount",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "gatesv100",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "step_one",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm_ps2data",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "gatesv100",
+      "passed": false,
+      "reason": "mismatch_201",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "review2015_fancytimer",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "circuit7",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm_ps2",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "dff8",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "bugs_addsubz",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "ece241_2013_q8",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "dualedge",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "always_nolatches",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "circuit6",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "circuit3",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "m2014_q3",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm_hdlc",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "fadd",
+      "passed": false,
+      "reason": "mismatch_59",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "mux9to1v",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "rule110",
+      "passed": false,
+      "reason": "mismatch_6206",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "wire_decl",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "circuit6",
+      "passed": false,
+      "reason": "mismatch_10",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "always_if",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "fsm2",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "bugs_addsubz",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm_ps2data",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "circuit3",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "vectorr",
+      "passed": false,
+      "reason": "mismatch_203",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "step_one",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "kmap1",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "vector2",
+      "passed": false,
+      "reason": "mismatch_109",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "bugs_mux2",
+      "passed": false,
+      "reason": "mismatch_110",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "review2015_count1k",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "lfsr5",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "fsm2",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "vectorgates",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "mux256to1",
+      "passed": false,
+      "reason": "mismatch_947",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm1",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "m2014_q4a",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "zero",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "conwaylife",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "timer",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "popcount255",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "shift18",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "2014_q3c",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "gates100",
+      "passed": false,
+      "reason": "mismatch_283",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "m2014_q3",
+      "passed": false,
+      "reason": "mismatch_48",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "review2015_fsmshift",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "notgate",
+      "passed": false,
+      "reason": "compile",
+      "syntax": true,
+      "compile": false
+    },
+    {
+      "task_id": "2014_q4a",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm2s",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "dff16e",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "fsm3onehot",
+      "passed": false,
+      "reason": "compile",
+      "syntax": false,
+      "compile": false
+    },
+    {
+      "task_id": "alwaysblock1",
+      "passed": true,
+      "reason": "pass",
+      "syntax": true,
+      "compile": true
+    },
+    {
+      "task_id": "rule90",
+      "passed": false,
+      "reason": "mismatch_7062",
+      "syntax": true,
+      "compile": true
+    }
+  ]
+}

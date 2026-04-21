@@ -172,7 +172,14 @@ class vLLMRollout(BaseRollout):
         )
 
         # Offload vllm model to reduce peak memory usage
-        self.inference_engine.sleep(level=1)
+        try:
+            self.inference_engine.sleep(level=1)
+        except RuntimeError as e:
+            if "CUDA error" in str(e):
+                logger.warning(f"vLLM sleep failed with CUDA error: {e}. "
+                              "Continuing without sleep mode. This may increase peak memory usage.")
+            else:
+                raise
 
         kwargs = dict(
             n=1,

@@ -177,10 +177,16 @@ class FSDPVLLMShardingManager(BaseShardingManager):
             log_gpu_memory_usage("After sync model weights in sharding manager", logger=logger)
             del params
         else:
-            if "tags" in inspect.signature(self.inference_engine.wake_up).parameters:
-                self.inference_engine.wake_up(tags=["weights"])
-            else:
-                self.inference_engine.wake_up()
+            try:
+                if "tags" in inspect.signature(self.inference_engine.wake_up).parameters:
+                    self.inference_engine.wake_up(tags=["weights"])
+                else:
+                    self.inference_engine.wake_up()
+            except RuntimeError as e:
+                if "CUDA error" in str(e) or "already awake" in str(e).lower():
+                    logger.warning(f"vLLM wake_up warning: {e}. Continuing.")
+                else:
+                    raise
 
             # update model params
             self.update_params(params, peft_config=peft_config)
@@ -190,8 +196,14 @@ class FSDPVLLMShardingManager(BaseShardingManager):
                 offload_fsdp_model_to_cpu(self.module)
             get_torch_device().empty_cache()
 
-            if "tags" in inspect.signature(self.inference_engine.wake_up).parameters:
-                self.inference_engine.wake_up(tags=["kv_cache"])
+            try:
+                if "tags" in inspect.signature(self.inference_engine.wake_up).parameters:
+                    self.inference_engine.wake_up(tags=["kv_cache"])
+            except RuntimeError as e:
+                if "CUDA error" in str(e) or "already awake" in str(e).lower():
+                    logger.warning(f"vLLM wake_up(kv_cache) warning: {e}. Continuing.")
+                else:
+                    raise
 
         log_gpu_memory_usage("After del state_dict and empty_cache in sharding manager", logger=logger)
 
@@ -209,7 +221,14 @@ class FSDPVLLMShardingManager(BaseShardingManager):
         ):
             self.inference_engine.offload_model_weights()
         else:
-            self.inference_engine.sleep(level=1)
+            try:
+                self.inference_engine.sleep(level=1)
+            except RuntimeError as e:
+                if "CUDA error" in str(e):
+                    logger.warning(f"vLLM sleep failed with CUDA error: {e}. "
+                                  "Continuing without weight offload. This may increase peak memory usage.")
+                else:
+                    raise
 
         self.module.train()
 

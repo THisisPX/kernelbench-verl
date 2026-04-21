@@ -8,7 +8,21 @@
 **/*.tar.gz
 **/playground
 **/wandb
-
+VerilogBenchmark/
+*.err
+*.out
+*.log
+tensorboard_log/
+*.slurm
+test_api_chinese_prompt.py
+test_api_fixed_prompt.py
+test_api_pass_rate.py
+test_api_same_samples.py
+test_api_urllib.py
+test_api_verl_prompt.py
+training_analysis.png
+training_report.txt
+validation_analysis.png
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]

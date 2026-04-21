@@ -83,6 +83,18 @@ def default_compute_score(data_source, solution_str, ground_truth, extra_info=No
         from . import search_r1_like_qa_em
 
         res = search_r1_like_qa_em.compute_score(solution_str, ground_truth)
+    elif data_source == "verilog_eval":
+        from . import verilog_eval
+
+        res = verilog_eval.compute_score(data_source, solution_str, ground_truth, extra_info)
+    elif data_source == "verilog_codefix":
+        from . import verilog_codefix
+
+        res = verilog_codefix.compute_score(data_source, solution_str, ground_truth, extra_info)
+    elif data_source == "kernelbench_repair":
+        from . import kernelbench_repair
+
+        res = kernelbench_repair.compute_score(data_source, solution_str, ground_truth, extra_info)
     else:
         raise NotImplementedError(f"Reward function is not implemented for {data_source=}")
 
